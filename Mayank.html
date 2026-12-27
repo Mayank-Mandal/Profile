@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal profile of Mayank Mandal —Learning web developing focused on accessible, responsive HTML and CSS.", Python, SQL and C>
+    <title>Mayank Mandal</title>
+    <link rel="icon" type="image/png" href="M.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header id="main-header">
+        <div class="container">
+            <h1>Mayank Mandal</h1>
+            <p class="role">First-Year B.Tech Student</p>
+            <p class="tagline">Exploring web development with HTML and CSS</p>
+        </div>
+    </header>
+    <nav id="navbar">
+        <div class="container">
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#interests">Interests</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        </div>
+    </nav>
+<main>
+    <div class="container">
+        <section id="about" class="card fade-in">
+            <h2>About Me</h2>
+            <div class="about-wrapper">
+                <div class="about-text">
+                    <p>
+                        Hello! I am a first-year student interested in how websites are designed and built.
+                        Right now, I am practicing page layouts, clean typography, and responsive design using pure HTML and CSS.
+                    </p>
+                    <p>
+                        I also like Gaming, would want to go into game dev. Other than that I am a big Foodie
+                        I also play Tabble Tennis and know to play Tabla. I love Hindi Music.
+                    </p>
+                </div>
+                <div class="photo-box">
+                    <img src="Mayank.jpeg" alt="Mayank Mandal's profile photo" class="profile-img">
+                    <p class="photo-caption">Mayank Mandal</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="card fade-in">
+            <h2>My Skills</h2>
+            <p class="section-note">Core technologies and concepts I am currently learning:</p>
+                <div class="skills-list">
+                    <div class="skill-pill"> HTML5 </div>
+                    <div class="skill-pill"> CSS </div>
+                    <div class="skill-pill"> C  </div>
+                    <div class="skill-pill"> Python </div>
+                    <div class="skill-pill"> MySQL </div>
+                    <div class="skill-pill"> GitHub Basics </div>
+                    <div class="skill-pill"> Problem Solving </div>
+                </div>
+        </section>
+
+        <section id="interests" class="card fade-in">
+            <h2>Hobbies &amp; Interests</h2>
+                <div class="interests-row">
+                    <div class="interest-box">
+                        <h3>Sports</h3>
+                        <p>Playing Table Tennis on weekends and keeping up with live matches of Cricket Sometimes.</p>
+                        <p>Also love to swim and swimming in ocean is favourite experience.</p>
+                    </div>
+                    <div class="interest-box">
+                        <h3>Music</h3>
+                        <p>Listening to indie and instrumental playlists while studying or coding.</p>
+                        <p>Top choice of music is Hindi romantics from Arijit Singh, Vishal Mishra and Shreya Ghoshal.</p>
+                    </div>
+                    <div class="interest-box">
+                        <h3>Tech &amp; Design</h3>
+                        <p>Reading about servers, Latest Tech news, Designing Game servers etc.</p>
+                    </div>
+                </div>
+        </section>
+        <section id="contact" class="card fade-in">
+            <h2>Contact Me</h2>
+            <p class="section-note">Want to say hello or share feedback? Send a message below.</p>
+
+            <form id="contact-form" action="#" method="post">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name"name="name" placeholder="Enter your name" required minlength="2">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email"  placeholder="you@example.com" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="age">Age</label>
+                        <input type="number" id="age" name="age" placeholder="e.g. 19" min="13" max="100" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Write your message here (minimum 10 characters)..." required minlength="10"></textarea>
+                </div>
+
+                <button type="submit" id="submit-btn">Send Message</button>
+            </form>
+        </section>
+    </div>
+</main>
+<footer id="main-footer">
+    <div class="container footer-content">
+        <p>&copy; 2026 Mayank Mandal. Built with HTML and CSS.</p>
+        <a href="#main-header" class="back-top">Back to Top &uarr;</a>
+    </div>
+</footer>
+</body>
+</html>
