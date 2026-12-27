@@ -1,14 +1,4 @@
-/* Colour Palette:
-   Steel Blue:   #2b5876
-   Deep Blue:    #1e3c52
-   Warm Accent:  #e07a5f
-   Page Bg:      #f2f5f8
-   Card Bg:      #ffffff
-   Dark Slate:   #1f2933
-   Body Text:    #2d3748
-*/
 
-/* Element selectors & base styles */
 * {
   box-sizing: border-box;
 }
