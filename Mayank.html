@@ -7,6 +7,9 @@
     <title>Mayank Mandal</title>
     <link rel="icon" type="image/png" href="M.png">
     <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Isometra&family=Shrikhand&display=swap" rel="stylesheet">
 </head>
 <body>
     <header id="main-header">
@@ -43,7 +46,7 @@
                 </div>
                 <div class="photo-box">
                     <img src="Mayank.jpeg" alt="Mayank Mandal's profile photo" class="profile-img">
-                    <p class="photo-caption">Mayank Mandal</p>
+                    <p class="photo-caption">Mayank Mandal Diwali 2026</p>
                 </div>
             </div>
         </section>
@@ -58,7 +61,6 @@
                     <div class="skill-pill"> Python </div>
                     <div class="skill-pill"> MySQL </div>
                     <div class="skill-pill"> GitHub Basics </div>
-                    <div class="skill-pill"> Problem Solving </div>
                 </div>
         </section>
 
@@ -101,7 +103,12 @@
                 <div class="form-row">
                     <div class="form-group">
                         <label for="age">Age</label>
-                        <input type="number" id="age" name="age" placeholder="e.g. 19" min="13" max="100" required>
+                        <input type="number" id="age" name="age" placeholder="e.g. 19" max="100" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="age">Contact Number</label>
+                        <input type="tel" id="contact" name="contact" placeholder="e.g. 1234567891" pattern="[0-9]{10}" maxlength="10" required>
                     </div>
                 </div>
 
